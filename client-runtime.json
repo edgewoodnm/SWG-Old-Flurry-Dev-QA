@@ -1,6 +1,6 @@
 {
-  "version": "0.1.17",
-  "size": 23893939,
-  "sha256": "c083f702a2e50c42865bf9bfae5d28d90f47961b395f0b91e619691c4e971f17",
-  "packageUrl": "https://github.com/edgewoodnm/SWG-Old-Flurry-Dev-QA/releases/download/runtime-0.1.17/Old-Flurry-Dev-QA-x64-Runtime-0.1.17.zip"
+  "packageUrl": "https://github.com/edgewoodnm/SWG-Old-Flurry-Dev-QA/releases/download/runtime-0.1.18/Old-Flurry-Dev-QA-x64-Runtime-0.1.18.zip",
+  "sha256": "bbfbf4149f5905377cf63706862c369e9d793299db1c33cf2ee1a1eaebe63abc",
+  "size": 23944965,
+  "version": "0.1.18"
 }
